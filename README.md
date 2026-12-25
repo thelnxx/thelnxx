@@ -2,7 +2,12 @@
 
 <p align="center">
   <a href="https://github.com/thelnxx">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9D4EDD&center=true&vcenter=true&width=600&lines=Software+Engineering+Student;Backend+%26+Frontend+Web+Developer;Python+Developer;Building+Web+Apps%2C+Discord+Bots+%26+Tools;Django+Website+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9D4EDD&center=true&vcenter=true&width=600&lines=Software+Engineering+Student;Backend+%26+Frontend+Web+Developer;Python+Developer;Building+Web+Apps%2C+Discord+Bots+%26+Open+Source+Tools" alt="Typing SVG" />
+</a>
+</p>
+<p align="center">
+  <a href="https://github.com/thelnxx">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=9D4EDD&center=true&vcenter=true&width=600&lines=Django+Website+Developer;Open+Source+Tool+Developer+based+Python+%26+C%23+for+Linux" alt="Typing SVG" />
 </a>
 </p>
 
