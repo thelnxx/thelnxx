@@ -6,14 +6,6 @@
 </a>
 </p>
 
-<p align="center">
-  <a href="#-about-me">About Me</a> •
-  <a href="#-tech-stack--tools">Tech Stack</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#-github-stats">Stats</a> •
-  <a href="#-connect-with-me">Connect</a>
-</p>
-
 ---
 
 ### 💫 About Me
